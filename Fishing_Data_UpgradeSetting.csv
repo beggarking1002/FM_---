@@ -1,0 +1,7 @@
+Upgrade_Type,UI_Text,Mode,설명(참고용)
+분류,언어 참조,단위,
+enum,string,string,
+BaitMaking,UPG_UI_1,TIME,분
+fishingRod,UPG_UI_2,FIXED_ADD,개수
+PlayerGrade,UPG_UI_3,RATE_TABLE,확률테이블 참조
+Ship,UPG_UI_4,FIXED_ADD,개수
