@@ -22,6 +22,30 @@ UPG_Bait_Desc,뽑기 생산 시간 단축,Reduce Gacha Time,
 UPG_Fishing_Desc,뽑기 저장량 증가,Expand Gacha Storage,
 UPG_Player_Desc,등급 확률업,Rank Rate Up,
 UPG_Ship_Desc,인벤토리 증가 ,Expand Inventory,
+UPG_Bait_ToolTip,"현재(레벨 {0}) : 입질 간격 {1}초
+다음(레벨 {2}) : 입질 간격 {3}초","Current(Lv.{0}) : Bite Interval {1} Seconds
+Next(Lv.{2}) : Bite Interval {3} Seconds",
+UPG_Bait_ToolTip_Max,"현재(레벨 {0}) : 입질 간격 {1}초
+최대 레벨입니다.","Current(Lv.{0}) : Bite Interval {1} Seconds
+Max Level!",
+UPG_FishingRod_ToolTip,"현재(레벨 {0}) : 낚싯대 개수 {1}개
+다음(레벨 {2}) : 낚싯대 개수 {3}개","Current(Lv.{0}) : {1} Fishing Rods
+Next(Lv.{2}) : {3} Fishing Rods",
+UPG_FishingRod_ToolTip_Max,"현재(레벨 {0}) : 낚싯대 갯수 {1}개
+최대 레벨입니다.","Current(Lv.{0}) : {1} Fishing Rods
+Max Level!",
+UPG_Player_ToolTip,"현재(레벨 {0}) : 좋은 물고기를 낚습니다!
+다음(레벨 {2}) : 더 좋은 물고기를 낚습니다!","Current(Lv.{0}) : You are a good fisherman!
+Next(Lv.{2}) : You can be a better fisherman!",
+UPG_Player_ToolTip_Max,"현재(레벨 {0}) : 최고의 물고기를 낚습니다!
+최대 레벨입니다.","Current(Lv.{0}) : You are the best fisherman ever!
+Max Level!",
+UPG_Ship_ToolTip,"현재(레벨 {0}) : 인벤토리 크기 {1}칸
+다음(레벨 {2}) : 인벤토리 크기 {3}칸","Current(Lv.{0}) : Inventory Size {1} slots
+Next(Lv.{2}) : Inventory Size {3} slots",
+UPG_Ship_ToolTip_Max,"현재(레벨 {0}) : 인벤토리 크기 {1}칸
+최대 레벨입니다.","Current(Lv.{0}) : Inventory Size {1} slots
+Max Level!",
 Creature_Type_1,물고기,Fish,Creature_Type_1
 Creature_Type_2,아이템,Item,
 Creature_Type_3,해초류,seaweed,

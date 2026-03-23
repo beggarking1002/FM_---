@@ -1,7 +1,7 @@
-Upgrade_Type,UI_Text,Mode,설명(참고용)
-분류,언어 참조,단위,
-enum,string,string,
-BaitMaking,UPG_UI_1,TIME,분
-fishingRod,UPG_UI_2,FIXED_ADD,개수
-PlayerGrade,UPG_UI_3,RATE_TABLE,확률테이블 참조
-Ship,UPG_UI_4,FIXED_ADD,개수
+Upgrade_Type,UI_Text,Mode,Tooltip_Format_ID,Tooltip_Format_Max_ID,설명(참고용)
+분류,언어 참조,단위,툴팁 포맷,최대레벨 툴팁 포맷,
+enum,string,enum,string,string,
+BaitMaking,UPG_UI_1,TIME,UPG_Bait_ToolTip,UPG_Bait_ToolTip_Max,분
+fishingRod,UPG_UI_2,FIXED_ADD,UPG_FishingRod_ToolTip,UPG_FishingRod_ToolTip_Max,개수
+PlayerGrade,UPG_UI_3,RATE_TABLE,UPG_Player_ToolTip,UPG_Player_ToolTip_Max,확률테이블 참조
+Ship,UPG_UI_4,FIXED_ADD,UPG_Ship_ToolTip,UPG_Ship_ToolTip_Max,개수
